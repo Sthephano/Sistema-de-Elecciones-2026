@@ -5,7 +5,7 @@ Licencia: Uso libre
 ---
 
 1. ¿Qué es este sistema?
-Es una herramienta práctica y de **uso libre** diseñada para realizar procesos de elecciones escolares de forma ágil dentro de una misma red local. Permite que el equipo organizador active el sistema en una computadora principal y que los puestos de votación accedan desde el navegador sin depender de internet externo.
+* Es una herramienta práctica y de **uso libre** diseñada para realizar procesos de elecciones escolares de forma ágil dentro de una misma red local. Permite que el equipo organizador active el sistema en una computadora principal y que los puestos de votación accedan desde el navegador sin depender de internet externo.
 
 ---
 
