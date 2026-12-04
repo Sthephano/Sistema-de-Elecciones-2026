@@ -1,5 +1,5 @@
 # Sistema de Elecciones Escolares
-Modalidad:LAN
+Modalidad: LAN
 Licencia: Uso libre
 
 ---
@@ -47,3 +47,9 @@ Licencia: Uso libre
 
 7. Uso libre
 * Este proyecto es de **uso libre** para fines educativos y comunitarios. Puedes descargarlo, utilizarlo en tu institución y compartirlo libremente.
+
+---
+
+**DESCARGAR** 
+* Mediafire: https://www.mediafire.com/file/c7qcq9ljebeemo5/Elecciones_2.rar/file
+* Google Drive: https://drive.google.com/file/d/1eBqqM7Fm8YkCVB80EfDP9Hv-f-Y6RzUk/view?usp=sharing
