@@ -1,0 +1,35 @@
+/* ✅ Laptops grandes (1440 x 900 o menos) */
+@media (max-width: 1440px) {
+    /* Ajustes para laptops grandes */
+}
+
+
+/* ✅ Laptops pequeños (1366 x 768 o menos) */
+@media (max-width: 1366px) {
+    /* Ajustes para laptops pequeños */
+    .caja p
+    {
+        font-size: 40px;
+    }
+}
+
+
+/* ✅ Tablets (1024 x 768 o menos) */
+@media (max-width: 1024px) {
+    /* Ajustes para tablets */
+}
+
+
+/* ✅ Celulares grandes (768 x 1024 o menos) */
+@media (max-width: 768px) {
+    /* Ajustes para celulares grandes tipo iPhone Plus, Galaxy S Ultra, etc. */
+    .caja h1
+    {
+        font-size: 50px;
+    }
+}
+
+/* ✅ Celulares pequeños (600 x 800 o menos) */
+@media (max-width: 600px) {
+    /* Ajustes para celulares pequeños, gama baja o antiguos */
+}

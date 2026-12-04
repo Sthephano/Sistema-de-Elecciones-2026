@@ -1,0 +1,51 @@
+/* 1. Asegurar que html y body ocupen la altura completa */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. El contenedor principal debe medir mínimo el 100% de la pantalla */
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* 3. El formulario toma el espacio sobrante y organiza su contenido en columna */
+#form-voto {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* 4. Tu regla de .partidos (permanece casi igual, asegurando que se expanda) */
+.partidos {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+}
+
+.espaciado {
+    display: flex;
+    gap: 100px;
+    flex-wrap: wrap; /* Opcional: para que se acomoden si la pantalla es muy angosta */
+    justify-content: center;
+}
+
+.partidos img {
+    width: 300px;
+}
+
+.partidos img:hover {
+    filter: brightness(90%);
+    box-shadow: 0 0 25px 1px rgb(0, 0, 0);
+}
+
+/* 5. Asegurar que el footer siempre se ubique al final */
+footer {
+    margin-top: auto;
+}
