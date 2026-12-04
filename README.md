@@ -46,4 +46,4 @@ Es una herramienta práctica y de **uso libre** diseñada para realizar procesos
 ---
 
 7. Uso libre
-8. Este proyecto es de **uso libre** para fines educativos y comunitarios. Puedes descargarlo, utilizarlo en tu institución y compartirlo libremente.
+   Este proyecto es de **uso libre** para fines educativos y comunitarios. Puedes descargarlo, utilizarlo en tu institución y compartirlo libremente.
