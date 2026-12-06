@@ -1,6 +1,6 @@
 # Sistema de Elecciones Escolares
-Modalidad: LAN
-Licencia: Uso libre
+* Modalidad: LAN
+* Licencia: Uso libre
 
 ---
 
