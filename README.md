@@ -51,5 +51,5 @@ Licencia: Uso libre
 ---
 
 **DESCARGAR** 
-* Mediafire: https://www.mediafire.com/file/c7qcq9ljebeemo5/Elecciones_2.rar/file
-* Google Drive: https://drive.google.com/file/d/1eBqqM7Fm8YkCVB80EfDP9Hv-f-Y6RzUk/view?usp=sharing
+* Mediafire: [aquí](https://www.mediafire.com/file/pmnyrcjkw9es0z9/Elecciones_2.rar/file)
+* Google Drive: [aquí](https://drive.google.com/file/d/1AlN-0TX6uFOX-neSnH9Sb9YSxReoJvTd/view?usp=sharing)
