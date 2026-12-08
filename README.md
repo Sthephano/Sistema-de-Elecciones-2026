@@ -51,5 +51,4 @@
 ---
 
 **DESCARGAR** 
-* Mediafire: [aquí](https://www.mediafire.com/file/pmnyrcjkw9es0z9/Elecciones_2.rar/file)
-* Google Drive: [aquí](https://drive.google.com/file/d/1AlN-0TX6uFOX-neSnH9Sb9YSxReoJvTd/view?usp=sharing)
+* Mediafire: [aquí](https://www.mediafire.com/file/em6ziga9uj24v9n/Elecciones_2.rar/file)
