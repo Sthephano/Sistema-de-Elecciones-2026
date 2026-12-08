@@ -50,5 +50,8 @@
 
 ---
 
+**REQUISITOS**
+* Winrar o Winzip
+
 **DESCARGAR** 
 * Mediafire: [aquí](https://www.mediafire.com/file/em6ziga9uj24v9n/Elecciones_2.rar/file)
